@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this codebase or paper in your research, please cite:"
+title: "Probe with Participation Trophies: Random-Reward RL as a Probe of LLM Capability"
+type: software
+authors:
+  - family-names: Mao
+    given-names: Yu
+  - family-names: Yu
+    given-names: Lei
+  - family-names: Zhu
+    given-names: Zining
+  - family-names: Zheng
+    given-names: Yusheng
+  - family-names: Li
+    given-names: Haohang
+  - family-names: Shi
+    given-names: Freda
+  - family-names: Yin
+    given-names: Yutong
+  - family-names: Wang
+    given-names: Zhaoran
+  - family-names: Niu
+    given-names: Jingcheng
+repository-code: "https://github.com/mynotwo/rl-random-prob"
+url: "https://arxiv.org/abs/2610.01066"
+preferred-citation:
+  type: article
+  title: "Probe with Participation Trophies: Random-Reward RL as a Probe of LLM Capability"
+  authors:
+    - family-names: Mao
+      given-names: Yu
+    - family-names: Yu
+      given-names: Lei
+    - family-names: Zhu
+      given-names: Zining
+    - family-names: Zheng
+      given-names: Yusheng
+    - family-names: Li
+      given-names: Haohang
+    - family-names: Shi
+      given-names: Freda
+    - family-names: Yin
+      given-names: Yutong
+    - family-names: Wang
+      given-names: Zhaoran
+    - family-names: Niu
+      given-names: Jingcheng
+  year: 2026
+  journal: "arXiv preprint arXiv:2610.01066"
+  url: "https://arxiv.org/abs/2610.01066"
